@@ -58,3 +58,8 @@ Imagebase search on ur verion Cs:Go
       jitter 0x48B854 [Enable / Disable]
       type 0x48B824 [0-static,1-jitter,2-spin]
       speed 0x48B8C4 [50-110]
+      shine   0x48C37C   [0-100]
+      reflectivity   0x48C33C   [0-100]
+      depth   0x48C38C   [0-100]
+     
+      
