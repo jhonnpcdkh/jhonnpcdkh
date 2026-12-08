@@ -45,8 +45,8 @@ Imagebase search on ur verion Cs:Go
       ragebot 0x48AC28 [Enable / Disable]
       antiaim 0x48B4FC [Enable / Disable]
       faststop 0x48C3C0 [Enable / Disable]
-      dt1 0x168050 [0//1-14]
-      dt2 0x168024 [0//1-14]
+      dt2 0x168050 [0//1-14]
+      dt1 0x168024 [0//1-14]
       send limit 0x48C6C0 [1-16]
       choke limit 0x48C6D0 [1-16]
       alternative conditions 0x48C708 [standing=1,moving=2,air=4,slowwalk=8//stand+mov=3//air+slowwalk=12//all=15
